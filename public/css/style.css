@@ -1,0 +1,88 @@
+/* public/css/style.css */
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif; /* Using Inter as requested */
+}
+
+main {
+  flex: 1;
+  padding-bottom: 60px; /* Space for footer */
+}
+
+.footer {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e7e7e7;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  border-radius: 0.5rem; /* Rounded corners */
+  padding: 0.25rem 0.5rem;
+}
+
+.nav-link {
+  border-radius: 0.3rem; /* Rounded corners for nav links */
+  transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.btn {
+  border-radius: 0.5rem; /* Rounded corners for buttons */
+}
+
+.card {
+  border-radius: 0.75rem; /* Rounded corners for cards */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.form-control,
+.form-select {
+  border-radius: 0.3rem; /* Rounded corners for form inputs */
+}
+
+/* New styles for Home Page */
+.card-link-box {
+  text-decoration: none; /* Remove underline from links */
+  color: inherit; /* Inherit text color */
+  display: block; /* Make the whole card clickable */
+  height: 100%; /* Ensure link covers entire card */
+}
+
+.card-link-box .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e0e0e0; /* Subtle border */
+}
+
+.card-link-box .card:hover {
+  transform: translateY(-5px); /* Lift effect on hover */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+}
+
+.hover-grow {
+  transition: transform 0.3s ease;
+}
+
+.hover-grow:hover {
+  transform: scale(1.03); /* Slightly enlarge on hover */
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important; /* Add shadow to buttons on hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar-nav {
+    text-align: center;
+  }
+  .navbar-nav .nav-item {
+    margin-bottom: 0.5rem;
+  }
+}
